@@ -20,7 +20,13 @@ Paste this above your request to try the idea without installing anything.
 
 ## Install the skill
 
-[Download the ZIP](https://github.com/hunainahmed777/Readback/archive/refs/heads/main.zip) and unzip it. Copy the inner [`readback`](readback/) folder, including `SKILL.md`, to the location for your assistant.
+With the skills CLI, run this in your terminal.
+
+```bash
+npx skills add hunainahmed777/Readback --skill readback
+```
+
+Prefer a manual install? [Download the ZIP](https://github.com/hunainahmed777/Readback/archive/refs/heads/main.zip) and unzip it. Copy the inner [`readback`](readback/) folder, including `SKILL.md`, to the location for your assistant.
 
 | Assistant | Where the file should end up | How to call it |
 | --- | --- | --- |
@@ -36,6 +42,12 @@ Call Readback by name and it’ll usually pause for your reply. If you’d like 
 When the assistant picks up the skill on its own, a simple typo fix can go straight through. If you say “yes, but…” it should apply the correction and keep the parts you already agreed on.
 
 You can read the [full instructions](readback/SKILL.md) in a couple of minutes. They guide the assistant’s replies. They can’t enforce a pause or block an action on their own.
+
+## From a rough request to a finished draft
+
+Once you’ve agreed on what to write, [Humanizer 3.0](https://github.com/hunainahmed777/Humanizer-3.0#try-it-in-any-chat) can help with the wording. For the presentation above, try this on a page of speaker notes.
+
+> Make this easier to say out loud. Keep the figures exactly as written and leave my opening joke alone.
 
 ## Found a misunderstanding?
 
