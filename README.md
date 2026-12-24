@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" width="144" height="144" alt="Readback logo">
+</p>
+
 # Readback
 
 I wanted my AI to tell me what it thought I meant before it got halfway through the wrong task. That’s what Readback does.
