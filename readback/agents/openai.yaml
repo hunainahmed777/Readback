@@ -1,0 +1,14 @@
+interface:
+  display_name: Readback
+  short_description: Hear what the AI understood before it acts
+  default_prompt: Use $readback to explain my goal in your own words and wait for me
+    to confirm or correct it.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
